@@ -8,9 +8,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
+    pi-agent = {
+      url = "github:earendil-works/pi/stable";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { nix-darwin, nixpkgs, nixos-hardware, ... }:
+  outputs = { nix-darwin, nixpkgs, nixos-hardware, pi-agent, ... }:
     {
       inherit nixpkgs nix-darwin;
 
@@ -43,6 +47,7 @@
           ./modules/common
           ./modules/darwin
           ./modules/darwin/work.nix
+          { _module.args = { inherit pi-agent; }; }
         ];
       };
     };

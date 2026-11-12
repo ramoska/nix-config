@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, pi-agent, ... }:
 
 {
   environment.systemPackages = with pkgs; [
@@ -18,6 +18,8 @@
     lazydocker
     prometheus
     glab
+    nodejs_27
+    pi-agent.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # Language servers
     gopls # Go LSP
@@ -72,6 +74,10 @@
       }
       {
         name = "claude-code";
+        greedy = true;
+      }
+      {
+        name = "codex";
         greedy = true;
       }
     ];

@@ -17,6 +17,8 @@
   homebrew = {
     enable = true;
     enableFishIntegration = true;
+    enableZshIntegration = true;
+    enableBashIntegration = true;
     taps = [
       {
         name = "nikitabobko/tap";
@@ -54,6 +56,10 @@
       }
       {
         name = "1password-cli";
+        greedy = true;
+      }
+      {
+        name = "tine";
         greedy = true;
       }
     ];
