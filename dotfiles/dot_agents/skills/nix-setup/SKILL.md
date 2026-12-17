@@ -1,11 +1,7 @@
 ---
 name: nix-setup
-description: >
-  Scaffolds this user's standard nix flake + direnv dev environment for a project:
-  flake.nix devShell, flake.lock, .envrc/.envrc.local split (nix shell opt-in,
-  never forced on everyone), .env/.env.local, and matching .gitignore entries.
-  Use when the user asks to add a nix env, nix flake, dev shell, or direnv setup
-  to a project, or invokes /nix-setup.
+disable-model-invocation: true
+description: Set up an optional Nix development shell with direnv.
 ---
 
 Sets up a reproducible dev shell without forcing nix/direnv on every contributor.

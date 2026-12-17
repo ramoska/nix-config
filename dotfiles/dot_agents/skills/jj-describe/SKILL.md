@@ -1,10 +1,7 @@
 ---
 name: jj-describe
-description: >
-  Writes/updates a jj (Jujutsu) commit description in this user's required format:
-  type-prefixed subject line, blank line, then a prose body focused on implications
-  and reasoning rather than code paths. Use when the user asks to describe, redo,
-  or fix a jj commit message, or invokes /jj-describe.
+disable-model-invocation: true
+description: Write or update a jj change description in the required format.
 ---
 
 Write the description via `jj describe -m "..."`, never `git commit`.

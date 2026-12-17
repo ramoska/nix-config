@@ -1,7 +1,7 @@
 ---
 name: create-stacked-mr
-description: Creates stacked GitLab merge requests via the GitLab MCP from several jj changes — one MR per change, each targeting the previous change's branch — using the commit subject as title and the commit body, minus trailers like Co-Authored-By, as description, and assigning the MR author. Use when the user asks to create/open stacked merge requests or MRs for several changes, or invokes /create-stacked-mr. For a single change, use create-mr.
-model: sonnet
+disable-model-invocation: true
+description: Open stacked GitLab merge requests for several jj changes.
 ---
 
 # Create stacked merge requests

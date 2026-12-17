@@ -1,7 +1,7 @@
 ---
 name: create-mr
-description: Creates a single GitLab merge request via the GitLab MCP from the one jj change between trunk and @, using the commit subject as title and the commit body, minus trailers like Co-Authored-By, as description, and assigning the MR author. Use when the user asks to create/open a merge request or MR for one change, or invokes /create-mr. For several changes, use create-stacked-mr.
-model: haiku
+disable-model-invocation: true
+description: Open a GitLab merge request for one jj change.
 ---
 
 # Create merge request
