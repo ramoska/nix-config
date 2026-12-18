@@ -21,13 +21,13 @@
     enableBashIntegration = true;
     taps = [
       {
-        name = "nikitabobko/tap";
+        name = "anomalyco/tap";
         trusted = true;
       }
     ];
     casks = [
       {
-        name = "aerospace";
+        name = "anomalyco/tap/spaceman";
         greedy = true;
       }
       {
